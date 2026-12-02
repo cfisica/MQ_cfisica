@@ -16,3 +16,5 @@ também torna a resolução desses potenciais um rico material para a aprendizag
 Os casos estudados apresentam soluções analíticas fáceis de ser encontradas e
 examinadas, ou soluções do tipo transcendental, que podem ser determinadas por simples métodos numéricos.
 
+O Livro está hospedado em Netlify -->
+[bycfisica](https://bycfisica.netlify.app/)
