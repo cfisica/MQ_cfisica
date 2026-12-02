@@ -1,6 +1,6 @@
-# MQ_GitBook_Cassio
+# Livro_MQ_Cassio
 
-Escrevi  __Mecânica Quântica: Confinamento e Espalhamento por Potenciais Retangulares__
+Escrevi __Mecânica Quântica: Confinamento e Espalhamento por Potenciais Retangulares__
 com o objetivo examinar os principais fundamentos da mecânica quântica 
 através de estruturas unidimensionais que envolvem potenciais retangulares.
 É importante saber o comportamento do elétron quando está sob a influência de
